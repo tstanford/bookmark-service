@@ -19,7 +19,7 @@ public class Bookmark implements Cloneable {
     @Column(name = "url", length = 4096)
     private String url;
 
-    @Column(name = "favicon2", length = 200000)
+    @Column(name = "favicon2", length = 2000000)
     private String favicon;
 
     @Column(name = "group_id")
